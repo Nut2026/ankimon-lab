@@ -1,0 +1,1 @@
+Note: **`legacy/`** contains the scripts i've created for (very) ol-legacy ankimon versions (more legacy than v2.0-E), so they might no longer be compatible or the files/features they work on/with are deprecated. leaving them here for commits- as a memor- to save my device from limited storage, cheers!
