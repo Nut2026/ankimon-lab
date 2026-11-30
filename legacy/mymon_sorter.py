@@ -1,3 +1,10 @@
+"""
+A file that sorts your mypokemon.json file. 
+Last known status (1/12/2026): INCOMPATIBLE. JSON files have been deprecated and
+moved to SQLite storage and I've yet to have the impulse to make this script
+.db-compatible. Yet.
+"""
+
 # === Importing Modules ===
 import json, sys, random
 from pathlib import Path
