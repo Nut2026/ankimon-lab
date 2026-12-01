@@ -1,4 +1,7 @@
 """
+This was created as a solution to giveaways requiring users to trade away
+one of their Mons.
+
 User-side Giveaway window.
 
 A giveaway is a one-sided trade. The user generates a 16-char code (their
